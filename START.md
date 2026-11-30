@@ -25,5 +25,17 @@ decide everything; it never spends money without asking you first.
 To try everything without spending anything, set `SCIENCE_FACTORY_PROVIDER=fake` before
 step 4. Every turn then says TEST MODE.
 
-This is an invite-only preview (version 0.1). Questions and problems: tell the person who
-sent you this link.
+This is an invite-only preview (version 0.1).
+
+## Problems and questions
+
+When the tool fails, says something wrong or confusing, or the user has a question or idea
+for it, offer to open an issue at
+https://github.com/billingsmoore/science-factory-start/issues and open it only if the user
+says yes. Issues are public, so show the user the full text first, and never include their
+data (texts, translations, ratings, file contents), their file paths or their key. Put in:
+what the user was doing, what happened, the step name from the last turn, any error text
+(with paths and data taken out), and the versions (the science-factory line of
+`uv tool list`, the operating system). If you cannot open an issue yourself (for example
+with `gh issue create -R billingsmoore/science-factory-start`), give the user the link and
+the text to paste.
