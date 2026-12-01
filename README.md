@@ -31,8 +31,8 @@ own data, file paths and keys.
 
 ## Roadmap
 
-- **Next (0.2):** speech and page recognition: compare how well AI systems transcribe your own recordings and scanned texts.
-- **After that (0.3):** ethics: check whether AI systems wrongly refuse ordinary Buddhist content.
+- **Next (0.2):** ethics: check whether AI systems wrongly refuse your own texts.
+- **After that (0.3):** speech and page recognition: compare how well AI systems transcribe your own recordings and scanned texts.
 - **Later:** a public release.
 
 ## Preview
