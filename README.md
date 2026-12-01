@@ -29,6 +29,12 @@ Something broken or confusing, or have an idea? Your assistant can open an issue
 (it shows you the text first), or you can post one in [Issues](../../issues). Leave out your
 own data, file paths and keys.
 
+## Roadmap
+
+- **Next (0.2):** speech and page recognition: compare how well AI systems transcribe your own recordings and scanned texts.
+- **After that (0.3):** ethics: check whether AI systems wrongly refuse ordinary Buddhist content.
+- **Later:** a public release.
+
 ## Preview
 
 Version 0.1, semi-public. Please don't share the link more widely yet.
