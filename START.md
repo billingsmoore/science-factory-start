@@ -25,7 +25,7 @@ decide everything; it never spends money without asking you first.
 To try everything without spending anything, set `SCIENCE_FACTORY_PROVIDER=fake` before
 step 4. Every turn then says TEST MODE.
 
-This is an invite-only preview (version 0.1).
+This is an invite-only preview (version 0.2).
 
 ## Problems and questions
 
