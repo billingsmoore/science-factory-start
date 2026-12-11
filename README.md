@@ -31,10 +31,11 @@ own data, file paths and keys.
 
 ## Roadmap
 
-- **New in 0.2:** ethics: check whether AI systems wrongly refuse your own texts.
-- **Next (0.3):** speech and page recognition: compare how well AI systems transcribe your own recordings and scanned texts.
+- **New in 0.3:** speech and page recognition: compare how well AI systems transcribe your own recordings and scanned texts, or public benchmarks.
+- **In 0.2:** ethics: check whether AI systems wrongly refuse your own texts.
+- **Next:** shared results: add your study's results to a shared archive and compare them with others'.
 - **Later:** a public release.
 
 ## Preview
 
-Version 0.2, semi-public. Please don't share the link more widely yet.
+Version 0.3, semi-public. Please don't share the link more widely yet.
